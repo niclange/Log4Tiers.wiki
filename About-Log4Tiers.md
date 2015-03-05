@@ -4,3 +4,5 @@ This tool is adapted to n-tiers applications with a service interface. Each tier
 
 # Dependencies
 It use Spring AOP, AspecJ and Log4J.
+
+http://capverszero.blogspot.com/2015/01/logger-les-performances-avec-laop-dans.html
